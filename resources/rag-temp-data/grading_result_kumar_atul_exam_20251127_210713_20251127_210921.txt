@@ -1,0 +1,72 @@
+EXAM RESULT - Kumar Atul
+======================================
+
+Exam: Exam on Light - Reflection and Refraction
+Subject: Class 10 Physics
+Chapter: Light - Reflection and Refraction
+Difficulty: hard
+Date Taken: 2025-11-27 21:09:21
+Final Score: 50/50 (100%)
+
+DETAILED PERFORMANCE:
+
+-----------------------------------
+Question 1: mcq (10/10 points)
+
+Q: In the context of the laws of reflection, what is meant by the normal line, and how does it relate to the incident and reflected rays?
+
+Options: a) It is a line that indicates the speed of light., b) It is a line that runs parallel to the surface., c) It is a line perpendicular to the surface at the point of incidence., d) It only applies to convex mirrors.
+
+Correct Answer: c) It is a line perpendicular to the surface at the point of incidence.
+
+Score: 100%
+Status: Correct
+Feedback: Correctly identified that the normal line is perpendicular to the surface at the point of incidence.
+
+-----------------------------------
+Question 2: mcq (10/10 points)
+
+Q: What role does the concept of magnification play in lenses, and how does it differ between real and virtual images?
+
+Options: a) Magnification is always greater than one for real images., b) Virtual images cannot have magnification., c) Magnification provides a relationship between object height and image height., d) Magnification is unimportant in optics.
+
+Correct Answer: c) Magnification provides a relationship between object height and image height.
+
+Score: 100%
+Status: Correct
+Feedback: Correctly stated that magnification provides a relationship between object height and image height.
+
+-----------------------------------
+Question 3: subjective (10/10 points)
+
+Q: Explain how the refractive index of a medium affects the bending of light when it passes from air into that medium.
+
+Correct Answer: The refractive index is a measure of how much the speed of light is reduced in a medium compared to vacuum. When light passes from air (lower refractive index) into a medium with a higher refractive index, it slows down and bends towards the normal. This bending angle increases with a higher refractive index, affecting how we see objects within that medium.
+
+Score: 100%
+Status: Correct
+Feedback: Well articulated answer explaining how the refractive index affects the bending of light, including how it relates to perception of objects.
+
+-----------------------------------
+Question 4: subjective (10/10 points)
+
+Q: Discuss the importance of the mirror formula in practical applications, such as in telescopes or cameras.
+
+Correct Answer: The mirror formula (1/f = 1/v + 1/u) is crucial in optics, particularly in devices like telescopes and cameras. It allows understanding of image formation characteristics based on object placement, which is essential for achieving desired focus and clarity in images. In telescopes, it helps in calculating the position of celestial objects while ensuring the images produced are clear and precise.
+
+Score: 100%
+Status: Correct
+Feedback: Completely captured the essence of the mirror formula and its importance in practical applications using clear examples.
+
+-----------------------------------
+Question 5: subjective (10/10 points)
+
+Q: How do the powers of convex and concave lenses differ, and what implications does this have for their use in eyeglasses?
+
+Correct Answer: The power of convex lenses is positive and helps converge light, making them suitable for farsightedness (hyperopia). In contrast, concave lenses have negative power and diverge light, aiding those with nearsightedness (myopia). This fundamental difference determines their applications in correcting vision, as opticians prescribe the appropriate lens type based on the individual's sight needs.
+
+Score: 100%
+Status: Correct
+Feedback: Accurate explanation of the differences between convex and concave lenses and their implications for vision correction.
+
+

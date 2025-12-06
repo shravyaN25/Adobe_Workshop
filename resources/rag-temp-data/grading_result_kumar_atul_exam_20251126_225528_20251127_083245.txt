@@ -1,0 +1,72 @@
+EXAM RESULT - Kumar Atul
+======================================
+
+Exam: Class 10 Physics Exam
+Subject: Class 10 Physics
+Chapter: Light - Reflection and Refraction
+Difficulty: medium
+Date Taken: 2025-11-27 08:32:45
+Final Score: 38/60 (63%)
+
+DETAILED PERFORMANCE:
+
+-----------------------------------
+Question 1: mcq (10/10 points)
+
+Q: What is the angle of reflection if the angle of incidence is 30 degrees?
+
+Options: a) 30 degrees, b) 60 degrees, c) 45 degrees, d) 90 degrees
+
+Correct Answer: a) 30 degrees
+
+Score: 100%
+Status: Correct
+Feedback: Correct! You properly identified that the angle of reflection equals the angle of incidence (30 degrees).
+
+-----------------------------------
+Question 2: numerical (9/15 points)
+
+Q: A concave mirror produces an image 12 cm behind the mirror when the object is placed 8 cm in front of it. Calculate the focal length of the mirror.
+
+Correct Answer: f = 4.8 cm (use mirror formula: 1/f = 1/v + 1/u)
+
+Score: 60%
+Status: Incorrect/Partial
+Feedback: Good attempt at using the mirror formula. You got the final answer f = 4.8 cm which is correct. However, you didn't show complete working - missing intermediate steps and sign convention explanation. Also need to state whether mirror is concave or convex based on the positive focal length.
+
+-----------------------------------
+Question 3: mcq (10/10 points)
+
+Q: Which type of lens has a positive focal length?
+
+Options: a) Concave lens, b) Convex lens, c) Plane mirror, d) Flat lens
+
+Correct Answer: b) Convex lens
+
+Score: 100%
+Status: Correct
+Feedback: Perfect! Correctly identified that convex lens has positive focal length.
+
+-----------------------------------
+Question 4: numerical (9/15 points)
+
+Q: An object is placed 10 cm from a converging lens with a focal length of 5 cm. Calculate the image distance.
+
+Correct Answer: v = 3.33 cm (use lens formula: 1/f = 1/v + 1/u)
+
+Score: 60%
+Status: Incorrect/Partial
+Feedback: Good attempt! You used the lens formula correctly: 1/f = 1/v + 1/u. With f = 5 cm and u = -10 cm, you calculated v = 10 cm. However, you made a small arithmetic error. The correct answer is v = 10 cm, not 3.33 cm. Your approach and method were correct, just double-check your calculations.
+
+-----------------------------------
+Question 5: subjective (0/10 points)
+
+Q: Explain the concept of refraction and its significance in the formation of images.
+
+Correct Answer: Refraction is the bending of light when passing from one medium to another, crucial for image formation as it allows lenses to focus light.
+
+Score: 0%
+Status: Incorrect/Partial
+Feedback: Insufficient answer. You only mentioned 'light bending' without explaining the phenomenon. Need to include: WHY light bends (speed change in different media), definition of refractive index, Snell's law, real examples (pencil in water, prism), and detailed explanation of how lenses use refraction to converge/diverge light for image formation.
+
+

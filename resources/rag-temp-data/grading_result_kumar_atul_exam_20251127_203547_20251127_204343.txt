@@ -1,0 +1,70 @@
+EXAM RESULT - Kumar Atul
+======================================
+
+Exam: Exam on Light - Reflection and Refraction
+Subject: Class 10 Physics
+Chapter: Light - Reflection and Refraction
+Difficulty: easy
+Date Taken: 2025-11-27 20:43:43
+Final Score: 50/50 (100%)
+
+DETAILED PERFORMANCE:
+
+-----------------------------------
+Question 1: subjective (10/10 points)
+
+Q: What is the law of reflection? Explain its significance in understanding how light interacts with surfaces.
+
+Correct Answer: The law of reflection states that the angle of incidence is equal to the angle of reflection, and it is significant as it describes how light behaves when striking reflective surfaces, allowing us to understand phenomena such as mirrors and reflection in water.
+
+Score: 100%
+Status: Correct
+Feedback: Excellent answer! You clearly explained the law of reflection and its significance, covering all key aspects.
+
+-----------------------------------
+Question 2: subjective (10/10 points)
+
+Q: Describe the concept of refractive index. How does it affect the bending of light as it passes from one medium to another?
+
+Correct Answer: The refractive index is the ratio of the speed of light in a vacuum to the speed of light in a medium. It affects how much light bends as it enters a new medium; a higher refractive index means greater bending, affecting optical devices and natural phenomena like rainbows.
+
+Score: 100%
+Status: Correct
+Feedback: Great job! You thoroughly described the refractive index and its effects on light bending with clear examples.
+
+-----------------------------------
+Question 3: subjective (10/10 points)
+
+Q: What is magnification in optics? How does it relate to image distance and object distance?
+
+Correct Answer: Magnification is the ratio of the height of the image to the height of the object. It relates to image distance and object distance through the formula m = -v/u, indicating how the size of an image changes based on its distance from the lens or mirror compared to the object distance.
+
+Score: 100%
+Status: Correct
+Feedback: Well done! You correctly articulated the concept of magnification and its relation to image and object distances.
+
+-----------------------------------
+Question 4: mcq (10/10 points)
+
+Q: Which factors determine the power of a lens? How is it useful in real-world applications like eyeglasses or cameras?
+
+Options: a) Focal length, b) Diameter of the lens, c) Material of the lens, d) Shape of the lens
+
+Correct Answer: a) Focal length
+
+Score: 100%
+Status: Correct
+Feedback: Correct answer! You accurately identified the factor that determines the power of a lens.
+
+-----------------------------------
+Question 5: subjective (10/10 points)
+
+Q: In your own words, explain how a convex lens differs from a concave lens. What are their practical applications?
+
+Correct Answer: A convex lens converges light rays to a focal point, while a concave lens diverges them. Convex lenses are commonly used in magnifying glasses and cameras, while concave lenses are used in glasses for nearsightedness and other optical devices.
+
+Score: 100%
+Status: Correct
+Feedback: Excellent explanation of the differences between convex and concave lenses, along with their practical applications.
+
+

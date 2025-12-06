@@ -1,0 +1,73 @@
+{
+	"metadata": {
+		"chapter": "Light - Reflection and Refraction",
+		"subject": "Class 10 Physics",
+		"generatedAt": "2025-11-27 21:47:37",
+		"filename": "exam_20251127_214737.json",
+		"difficulty": "medium"
+	},
+	"exam": {
+		"questions": [
+			{
+				"number": 1,
+				"correctAnswer": "b) The angle of incidence equals the angle of reflection.",
+				"options": [
+					"a) The angle of incidence is always less than the angle of reflection.",
+					"b) The angle of incidence equals the angle of reflection.",
+					"c) The angle of incidence is greater than the angle of reflection only in concave mirrors.",
+					"d) The angle of incidence does not relate to the angle of reflection."
+				],
+				"points": 10,
+				"type": "mcq",
+				"question": "What does the law of reflection state about the relationship between the angle of incidence and the angle of reflection?"
+			},
+			{
+				"number": 2,
+				"correctAnswer": "b) Concave lens, because it diverges light.",
+				"options": [
+					"a) Convex lens, because it converges light.",
+					"b) Concave lens, because it diverges light.",
+					"c) Plane lens, because it does not change the light's path.",
+					"d) Any type of lens will work for myopia."
+				],
+				"points": 10,
+				"type": "mcq",
+				"question": "Which type of lens would you use for correcting myopia, and why?"
+			},
+			{
+				"number": 3,
+				"correctAnswer": "When light rays pass from a less dense medium (like air) to a denser medium (like water), they slow down and change direction towards the normal line. This phenomenon is known as refraction and occurs because the speed of light is different in various media, leading to the bending of light at the interface between the two.",
+				"options": [
+
+				],
+				"points": 10,
+				"type": "subjective",
+				"question": "Describe what happens to light rays when they pass from a less dense medium (like air) to a denser medium (like water)."
+			},
+			{
+				"number": 4,
+				"correctAnswer": "In concave mirrors, the focal length is considered positive as it is measured as being in front of the mirror where real images are formed. In contrast, for convex mirrors, the focal length is negative because it is virtual and located behind the mirror. This difference affects the type of images produced; concave mirrors can produce real and inverted images or virtual erect images, while convex mirrors always produce virtual and erect images.",
+				"options": [
+
+				],
+				"points": 10,
+				"type": "subjective",
+				"question": "Explain how the concept of focal length differs in concave and convex mirrors, and what implications this has for image formation."
+			},
+			{
+				"number": 5,
+				"correctAnswer": "The power of a lens, defined as P = 1/f, indicates how strongly the lens converges or diverges light. A positive power signifies a convex lens, suitable for focusing light and correcting hyperopia, while a negative power indicates a concave lens used for myopia. This understanding informs the design and application of lenses in tools such as glasses, cameras, and microscopes, enabling specific corrections for vision and the proper manipulation of light for various optical devices.",
+				"options": [
+
+				],
+				"points": 10,
+				"type": "subjective",
+				"question": "What is the significance of the power of a lens, and how does it inform us about the lens's intended use and design?"
+			}
+		],
+		"chapter": "Light - Reflection and Refraction",
+		"subject": "Class 10 Physics",
+		"totalPoints": 50,
+		"title": "Exam on Light - Reflection and Refraction"
+	}
+}

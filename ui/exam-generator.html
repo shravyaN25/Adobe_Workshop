@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 1: Exam Generator</title>
+    <link rel="stylesheet" href="../css/workshop.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Workshop 1: AI-Powered Exam Generator</h1>
+        <p>Generate structured exam questions using AI with hardcoded educational content.</p>
+        
+        <details class="info">
+            <summary>Learning Objectives (Click to expand)</summary>
+            <ul>
+                <li>Call AI service with structured prompts</li>
+                <li>Define JSON schema for consistent output</li>
+                <li>Handle and validate LLM responses</li>
+                <li>Build pedagogically sound assessments</li>
+            </ul>
+        </details>
+
+        <div class="card">
+            <h3>Generate Exam</h3>
+            
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" value="" placeholder="Loading...">
+            </div>
+            
+            <div class="form-group">
+                <label for="chapter">Chapter/Topic</label>
+                <input type="text" id="chapter" value="Light - Reflection and Refraction" placeholder="e.g., Light - Reflection and Refraction">
+            </div>
+            
+            <div class="form-group">
+                <label for="difficulty">Difficulty Level</label>
+                <select id="difficulty">
+                    <option value="medium" selected>Medium</option>
+                    <option value="easy">Easy</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            
+            <button id="generate-btn" class="btn" onclick="WorkshopApp.generateExam(true)">Generate Exam</button>
+            <button class="btn btn-secondary" onclick="WorkshopApp.generateExam(false)">Use Solution</button>
+            
+            <div class="note mt-20">
+                <strong>Instructions:</strong>
+                <ol>
+                    <li>Click "Generate Exam" to call the starter API endpoint (with TODOs)</li>
+                    <li>If it fails, open <code>api/workshop/workshop-1-generate-exam-starter.cfm</code> and complete the TODOs</li>
+                    <li>Test again until it works</li>
+                    <li>Compare your solution with "Use Solution" button</li>
+                </ol>
+                <p class="mt-10"><strong>Note:</strong> Generated exam is saved to <code>resources/questionspaper.json</code> and will be available for grading in Workshop 2.</p>
+                <p class="mt-10"><strong>💡 Chat Memory Demo:</strong> Click "Generate Exam" multiple times! The AI service persists in application scope, so it remembers previous exams and creates unique questions each time. Watch how it varies topics and question styles!</p>
+            </div>
+        </div>
+
+        <div id="exam-result" class="result-container"></div>
+
+        <details class="card mt-30">
+            <summary>Key Concepts Demonstrated (Click to expand)</summary>
+            <div>
+                <ul>
+                    <li><strong>Structured Prompting:</strong> Define exact JSON schema for consistent output</li>
+                    <li><strong>Role Definition:</strong> Set AI context with system message</li>
+                    <li><strong>Pedagogical Logic:</strong> Mix question types and difficulty levels</li>
+                    <li><strong>Error Handling:</strong> Always validate LLM JSON output</li>
+                </ul>
+                
+                <h4>Educational Value</h4>
+                <ul>
+                    <li>Time savings: Manual exam creation (2-3 hours) vs AI (2 minutes)</li>
+                    <li>Quality: Balanced difficulty, aligned to curriculum standards</li>
+                    <li>Variety: Generate multiple versions for different sections</li>
+                    <li>Customization: Adjust difficulty based on student performance</li>
+                </ul>
+            </div>
+        </details>
+
+        <!-- Exam History Section -->
+        <div class="card mt-30">
+            <h3>Previously Generated Exams</h3>
+            <div id="exam-history-section">
+                <div class="loading"><span class="spinner"></span> Loading exam history...</div>
+            </div>
+            
+            <div id="exam-history-display" class="mt-20 hidden">
+                <div class="mb-15">
+                    <h4>Exam Details</h4>
+                    <div id="exam-content" class="info-box-scroll"></div>
+                    <div class="highlight-box">
+                        <div class="flex-container">
+                            <strong class="btn-nowrap">AI-Powered PDF Generation (Function Tools Demo):</strong>
+                            <input type="text" id="pdf-request" value="Generate a question paper for students" 
+                                   placeholder="Tell the AI what you want..." class="flex-input">
+                            <button class="btn btn-nowrap" onclick="WorkshopApp.aiGeneratePDF(true)">
+                                Generate PDF
+                            </button>
+                            <button class="btn btn-secondary btn-nowrap" onclick="WorkshopApp.aiGeneratePDF(false)">
+                                Use Solution
+                            </button>
+                        </div>
+                        <div class="mt-10">
+                            <span class="text-muted">Or use direct buttons:</span>
+                            <button class="btn btn-secondary btn-ml-10" onclick="WorkshopApp.generateExamPDF('full')">
+                                Full PDF (with Answers)
+                            </button>
+                            <button class="btn btn-secondary btn-ml-5" onclick="WorkshopApp.generateExamPDF('questions')">
+                                Question Paper PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="pdf-status" class="mt-15"></div>
+            </div>
+        </div>
+
+        <div class="mt-30">
+            <a href="../index.html" class="btn btn-secondary">Back to Home</a>
+            <a href="exam-grader.html" class="btn">Next: Workshop 2</a>
+        </div>
+    </div>
+    
+    <!-- Load scripts at the end for better performance and reliability -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load configuration from API on page load
+        fetch('../api/config.cfm')
+            .then(response => response.json())
+            .then(config => {
+                // Populate form fields with config values
+                document.getElementById('subject').value = config.defaultSubject;
+                document.getElementById('subject').placeholder = 'e.g., ' + config.defaultSubject;
+                document.getElementById('chapter').value = config.defaultChapter;
+                document.getElementById('difficulty').value = config.defaultDifficulty;
+            })
+            .catch(error => {
+                console.error('Failed to load config:', error);
+                // Fallback to hardcoded values
+                document.getElementById('subject').value = 'Class 10 Physics';
+                document.getElementById('subject').placeholder = 'e.g., Class 10 Physics';
+            });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 2: AI Grader</title>
+    <link rel="stylesheet" href="../css/workshop.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Workshop 2: AI-Powered Answer Grading</h1>
+        <p>Automatically grade student answers across different question types with detailed feedback.</p>
+        
+        <details class="info">
+            <summary>Learning Objectives (Click to expand)</summary>
+            <ul>
+                <li>Build type-specific grading rubrics</li>
+                <li>Generate constructive feedback</li>
+                <li>Handle MCQ, numerical, and subjective answers</li>
+                <li>Ensure fair and consistent evaluation</li>
+            </ul>
+        </details>
+
+        <div class="card">
+            <h3>Select Exam Paper</h3>
+            
+            <div id="exam-selector-section" class="mb-20">
+                <div class="loading"><span class="spinner"></span> Loading available exams...</div>
+            </div>
+        </div>
+
+        <div class="card hidden" id="exam-questions-section">
+            <h3>Exam Questions</h3>
+            
+            <div id="exam-metadata-display" class="mb-15">
+                <!-- Exam metadata will be displayed here -->
+            </div>
+            
+            <div id="exam-questions-display">
+                <!-- Questions will be displayed here -->
+            </div>
+        </div>
+
+        <div class="card hidden" id="answer-submission-section">
+            <h3>Submit Your Answers</h3>
+            
+            <div class="note mb-15">
+                <strong>Instructions:</strong> Enter your name below, then scroll up to each question and enter your answer in the answer box provided below each question.
+            </div>
+            
+            <div class="form-group">
+                <label for="student-name">Student Name</label>
+                <input type="text" id="student-name" placeholder="Enter your name" value="John_Doe">
+            </div>
+            
+            <div class="highlight-box">
+                <strong>💡 Tip:</strong> Each question above has its own answer box. Enter your answers directly below each question, then come back here to submit all at once.
+            </div>
+            
+            <button id="grade-all-btn" class="btn" onclick="WorkshopApp.gradeAllAnswers(true)">Grade All Answers</button>
+            <button class="btn btn-secondary" onclick="WorkshopApp.gradeAllAnswers(false)">Use Solution</button>
+            
+            <div class="note mt-20">
+                <strong>Workshop Instructions:</strong>
+                <ol>
+                    <li>Enter your answers in the individual boxes below each question above</li>
+                    <li>Click "Grade All Answers" to call the starter API endpoint</li>
+                    <li>If it fails, open <code>api/workshop/workshop-2-grade-all-starter.cfm</code> and complete the TODOs</li>
+                    <li>Review the grading results and feedback</li>
+                    <li>Compare your solution with "Use Solution" button</li>
+                </ol>
+            </div>
+        </div>
+
+        <div id="grading-result" class="result-container"></div>
+
+        <div class="card hidden mt-20" id="mcp-storage-section">
+            <h3>MCP Storage Demo (Function Tools via MCP)</h3>
+            <p>After grading, demonstrate storing results using AI with MCP client/server architecture.</p>
+            
+            <div class="highlight-box">
+                <div class="flex-container">
+                    <strong class="btn-nowrap">Ask AI to Store Results via MCP:</strong>
+                    <input type="text" id="mcp-storage-request" value="Store the grading results using the MCP tool" 
+                           placeholder="Natural language request to AI..." class="flex-input">
+                    <button class="btn btn-nowrap" onclick="WorkshopApp.storeMcpResults(true)">
+                        Store via MCP
+                    </button>
+                    <button class="btn btn-secondary btn-nowrap" onclick="WorkshopApp.storeMcpResults(false)">
+                        Use Solution
+                    </button>
+                </div>
+                <div id="mcp-storage-status" class="mt-10"></div>
+            </div>
+            
+            <div class="note mt-15">
+                <strong>Instructions:</strong>
+                <ol>
+                    <li>Click "Store via MCP" to call the starter API endpoint (with 6 TODOs)</li>
+                    <li>If it fails, open <code>api/workshop/workshop-4-store-results-mcp-starter.cfm</code> and complete the TODOs:
+                        <ul>
+                            <li>TODO 1: Configure chat model</li>
+                            <li>TODO 2: Build MCP transport (HTTP to resultStorageServer)</li>
+                            <li>TODO 3: Build MCP client capabilities</li>
+                            <li>TODO 4: Build MCP client</li>
+                            <li>TODO 5: Create AI service with MCP tools</li>
+                            <li>TODO 6: Set system message and call AI</li>
+                        </ul>
+                    </li>
+                    <li>Test again until it works</li>
+                    <li>Compare your solution with "Use Solution" button</li>
+                </ol>
+                <p><strong>How It Works:</strong> AI receives natural language request → Decides to call storeGradingResults MCP tool → MCP Client sends HTTP request → MCP Server routes to resultStorageTool.cfc → Results saved to resources/result/ folder</p>
+            </div>
+        </div>
+
+        <details class="card mt-30">
+            <summary>Example Answers to Test (Click to expand)</summary>
+            <div>
+                <div class="card">
+                    <h4>MCQ Example</h4>
+                    <strong>Question:</strong> Which of the following statements correctly describes the law of reflection?<br>
+                    <strong>Correct Answer:</strong> b) The angle of incidence equals the angle of reflection<br>
+                    <strong>Test Answers:</strong>
+                    <ul>
+                        <li>Correct: "b" or "b)"</li>
+                        <li>Incorrect: "a" or "c"</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h4>Numerical Example</h4>
+                    <strong>Question:</strong> An object is placed 30 cm in front of a concave mirror with focal length 10 cm. Calculate the image distance.<br>
+                    <strong>Correct Answer:</strong> Using mirror formula: v = 15 cm<br>
+                    <strong>Test Answers:</strong>
+                    <ul>
+                        <li>Correct: "15 cm" or "v = 15 cm"</li>
+                        <li>Partial: "15" (correct value, missing unit)</li>
+                        <li>Incorrect: "20 cm" or "-10 cm"</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h4>Subjective Example</h4>
+                    <strong>Question:</strong> Explain the phenomenon of refraction and how it differs from reflection.<br>
+                    <strong>Correct Answer:</strong> Refraction is the bending of light when it passes from one medium to another due to change in speed. Unlike reflection where light bounces back, refraction involves light changing direction as it enters a different medium.<br>
+                    <strong>Test Answers:</strong>
+                    <ul>
+                        <li>Good: Complete explanation with key concepts</li>
+                        <li>Partial: Mentions bending but not speed change</li>
+                        <li>Weak: Only mentions "light bends"</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Key Concepts Demonstrated (Click to expand)</summary>
+            <div>
+                <ul>
+                    <li><strong>Type-Specific Rubrics:</strong> Different evaluation criteria for each question type</li>
+                    <li><strong>Fair Scoring:</strong> Consistent grading across all students</li>
+                    <li><strong>Constructive Feedback:</strong> Help students learn from mistakes</li>
+                    <li><strong>Partial Credit:</strong> Recognize partially correct answers</li>
+                </ul>
+                
+                <h4>Educational Value</h4>
+                <ul>
+                    <li>Time savings: Manual grading (10-15 min per paper) vs AI (30 seconds)</li>
+                    <li>Consistency: Same rubric applied to all students</li>
+                    <li>Detailed feedback: AI can provide specific guidance</li>
+                    <li>Scalability: Grade 100+ papers in minutes</li>
+                </ul>
+            </div>
+        </details>
+
+        <div class="mt-30">
+            <a href="exam-generator.html" class="btn btn-secondary">Previous: Workshop 1</a>
+            <a href="tools-demo.html" class="btn">Next: Workshop 3</a>
+        </div>
+    </div>
+    
+    <!-- Load scripts at the end for better performance and reliability -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,69 @@
+{
+	"examFilename": "exam_20251126_225528.json",
+	"studentName": "kumar_atul",
+	"finalScore": "38/50 (76%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Correct! You properly identified that the angle of reflection equals the angle of incidence (30 degrees).",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Good attempt at using the mirror formula. You got the final answer f = 4.8 cm which is correct. However, you didn't show complete working - missing intermediate steps and sign convention explanation. Also need to state whether mirror is concave or convex based on the positive focal length.",
+				"score": 60,
+				"questionNumber": 2,
+				"isCorrect": false
+			},
+			"points": 15,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Perfect! Correctly identified that convex lens has positive focal length.",
+				"score": 100,
+				"questionNumber": 3,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Good attempt! You used the lens formula correctly: 1/f = 1/v + 1/u. With f = 5 cm and u = -10 cm, you calculated v = 10 cm. However, you made a small arithmetic error. The correct answer is v = 10 cm, not 3.33 cm. Your approach and method were correct, just double-check your calculations.",
+				"score": 60,
+				"questionNumber": 4,
+				"isCorrect": false
+			},
+			"points": 15,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 0.0,
+			"grade": {
+				"feedback": "Insufficient answer. You only mentioned 'light bending' without explaining the phenomenon. Need to include: WHY light bends (speed change in different media), definition of refractive index, Snell's law, real examples (pencil in water, prism), and detailed explanation of how lenses use refraction to converge/diverge light for image formation.",
+				"score": 0,
+				"questionNumber": 5,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-27 08:32:45",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251127_083245",
+		"note": "First exam - showing potential but needs to work on subjective explanations"
+	}
+}
+

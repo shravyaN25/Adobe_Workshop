@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 4: RAG Integration (Optional)</title>
+    <link rel="stylesheet" href="../css/workshop.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Workshop 4: RAG Integration (Optional)</h1>
+        <p>Scale content sources beyond hardcoded strings using Retrieval-Augmented Generation.</p>
+        
+        <div class="warning">
+            <strong>Beyond Session Scope:</strong> This workshop is provided for self-study after the 2-hour session. RAG adds complexity and requires vector database setup.
+        </div>
+        
+        <details class="info">
+            <summary>Learning Objectives (Click to expand)</summary>
+            <ul>
+                <li>Understand RAG architecture and benefits</li>
+                <li>Implement semantic search over curriculum content</li>
+                <li>Generate context-aware questions from knowledge base</li>
+                <li>Add citations for verification and trust</li>
+            </ul>
+        </details>
+
+        <div class="card">
+            <h3>Generate Exam with RAG</h3>
+            
+            <div class="form-group">
+                <label for="rag-query">Topic Query</label>
+                <textarea id="rag-query" placeholder="Enter topics to search knowledge base...">Loading...</textarea>
+            </div>
+            
+            <button id="rag-btn" class="btn" onclick="WorkshopApp.runRagDemo()">Generate Exam with RAG</button>
+            
+            <div class="note mt-20">
+                <strong>Note:</strong> This demo uses simulated vector search. In production, you would:
+                <ol>
+                    <li>Store curriculum content in a vector database (Pinecone, Weaviate, etc.)</li>
+                    <li>Convert queries to embeddings</li>
+                    <li>Perform semantic search to find relevant content</li>
+                    <li>Pass retrieved content to LLM for question generation</li>
+                </ol>
+            </div>
+        </div>
+
+        <div id="rag-result" class="result-container"></div>
+
+        <details class="card mt-30">
+            <summary>What is RAG? (Click to expand)</summary>
+            <div>
+                <p><strong>Retrieval-Augmented Generation</strong> combines semantic search with LLM generation:</p>
+                
+                <ol>
+                    <li><strong>Index:</strong> Store curriculum content in a vector database</li>
+                    <li><strong>Query:</strong> User asks for exam on specific topic</li>
+                    <li><strong>Retrieve:</strong> Semantic search finds relevant content</li>
+                    <li><strong>Augment:</strong> Pass retrieved content to LLM as context</li>
+                    <li><strong>Generate:</strong> LLM creates questions based on actual content</li>
+                </ol>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Benefits of RAG (Click to expand)</summary>
+            <div>
+                <ul>
+                    <li><strong>Scale:</strong> Search across thousands of documents instantly</li>
+                    <li><strong>Accuracy:</strong> Ground questions in actual curriculum content</li>
+                    <li><strong>Currency:</strong> Always use latest textbooks and materials</li>
+                    <li><strong>Citations:</strong> Show sources for verification</li>
+                    <li><strong>Flexibility:</strong> Add new content without retraining AI</li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>RAG vs Hardcoded Content (Click to expand)</summary>
+            <div>
+            <h3>RAG vs Hardcoded Content</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Hardcoded (Workshops 1-3)</th>
+                        <th>RAG (Workshop 4)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Content Source</td>
+                        <td>Static strings in code</td>
+                        <td>Dynamic vector database</td>
+                    </tr>
+                    <tr>
+                        <td>Scalability</td>
+                        <td>Limited to what you code</td>
+                        <td>Search millions of documents</td>
+                    </tr>
+                    <tr>
+                        <td>Updates</td>
+                        <td>Code changes required</td>
+                        <td>Just update database</td>
+                    </tr>
+                    <tr>
+                        <td>Complexity</td>
+                        <td>Simple, fast to implement</td>
+                        <td>Requires vector DB setup</td>
+                    </tr>
+                    <tr>
+                        <td>Cost</td>
+                        <td>Low (just LLM calls)</td>
+                        <td>Higher (LLM + vector DB)</td>
+                    </tr>
+                    <tr>
+                        <td>Best For</td>
+                        <td>Small, stable content sets</td>
+                        <td>Large, changing knowledge bases</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Implementation Steps (Click to expand)</summary>
+            <div>
+            <h3>Implementation Steps</h3>
+            
+            <h4>1. Choose a Vector Database</h4>
+            <ul>
+                <li><strong>Pinecone:</strong> Managed, easy to use, paid</li>
+                <li><strong>Weaviate:</strong> Open-source, self-hosted</li>
+                <li><strong>ChromaDB:</strong> Lightweight, embedded option</li>
+                <li><strong>Milvus:</strong> High-performance, enterprise-grade</li>
+            </ul>
+            
+            <h4>2. Create Embeddings</h4>
+            <ul>
+                <li>Use OpenAI embeddings API or open-source models</li>
+                <li>Convert text chunks to vectors (1536 dimensions for OpenAI)</li>
+                <li>Store vectors with metadata (source, topic, grade level)</li>
+            </ul>
+            
+            <h4>3. Implement Search</h4>
+            <ul>
+                <li>Convert user query to embedding</li>
+                <li>Find top-k similar vectors (cosine similarity)</li>
+                <li>Retrieve associated text chunks</li>
+            </ul>
+            
+            <h4>4. Augment LLM Prompt</h4>
+            <ul>
+                <li>Include retrieved content in system message</li>
+                <li>Instruct LLM to base questions on provided content</li>
+                <li>Request citations for verification</li>
+            </ul>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Example RAG Prompt Structure (Click to expand)</summary>
+            <div>
+            <h3>Example RAG Prompt Structure</h3>
+            <pre>System: You are a Class 10 Physics teacher.
+
+Context from curriculum:
+[Retrieved Content 1: Laws of Reflection...]
+[Retrieved Content 2: Mirror formula derivation...]
+[Retrieved Content 3: Real vs virtual images...]
+
+Generate 3 MCQ questions based ONLY on the context provided above.
+Include citations showing which content section each question comes from.</pre>
+            </div>
+        </details>
+
+        <div class="mt-30">
+            <a href="tools-demo.html" class="btn btn-secondary">Previous: Workshop 3</a>
+            <a href="../index.html" class="btn">Back to Home</a>
+        </div>
+    </div>
+    
+    <!-- Load scripts at the end for better performance and reliability -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load configuration from API on page load
+        fetch('../api/config.cfm')
+            .then(response => response.json())
+            .then(config => {
+                // Populate textarea with example using config
+                const exampleQuery = `Create 3 questions about reflection in mirrors and lens applications for ${config.defaultSubject}`;
+                document.getElementById('rag-query').value = exampleQuery;
+            })
+            .catch(error => {
+                console.error('Failed to load config:', error);
+                // Fallback to hardcoded value
+                document.getElementById('rag-query').value = 'Create 3 questions about reflection in mirrors and lens applications for Class 10 Physics';
+            });
+    </script>
+</body>
+</html>
+

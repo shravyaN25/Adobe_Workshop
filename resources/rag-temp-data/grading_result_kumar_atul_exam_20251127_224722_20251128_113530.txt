@@ -1,0 +1,72 @@
+EXAM RESULT - Kumar Atul
+======================================
+
+Exam: Light - Reflection and Refraction Exam
+Subject: Class 10 Physics
+Chapter: Light - Reflection and Refraction
+Difficulty: easy
+Date Taken: 2025-11-28 11:35:30
+Final Score: 47/50 (94%)
+
+DETAILED PERFORMANCE:
+
+-----------------------------------
+Question 1: mcq (10/10 points)
+
+Q: What statement best describes the law of reflection?
+
+Options: a) The angle of incidence is always greater than the angle of reflection, b) The angle of incidence equals the angle of reflection, c) The incident ray and reflected ray are always at 90 degrees, d) The normal line is irrelevant to the reflection process
+
+Correct Answer: b) The angle of incidence equals the angle of reflection
+
+Score: 100%
+Status: Correct
+Feedback: Correct! You accurately identified the correct statement about the law of reflection.
+
+-----------------------------------
+Question 2: mcq (10/10 points)
+
+Q: Which of the following statements about the refractive index is correct?
+
+Options: a) The refractive index is always less than 1, b) The refractive index is a measure of how fast light travels in a vacuum, c) The refractive index is the ratio of the speed of light in a vacuum to that in a medium, d) The refractive index has no relation with the angle of incidence
+
+Correct Answer: c) The refractive index is the ratio of the speed of light in a vacuum to that in a medium
+
+Score: 100%
+Status: Correct
+Feedback: Perfect answer! You correctly identified that refractive index is the ratio of the speed of light in vacuum to that in a medium.
+
+-----------------------------------
+Question 3: subjective (9/10 points)
+
+Q: Explain the difference between reflection and refraction of light.
+
+Correct Answer: Reflection is the bouncing back of light when it hits a reflective surface, while refraction is the bending of light as it passes from one medium to another.
+
+Score: 90%
+Status: Correct
+Feedback: Excellent explanation of the difference between reflection and refraction! Clear and concise. Could add one more detail about how angles are measured relative to the normal in both cases.
+
+-----------------------------------
+Question 4: subjective (9/10 points)
+
+Q: Describe the significance of the focal point in lenses.
+
+Correct Answer: The focal point is the point where parallel rays of light converge after passing through a lens, which is crucial for image formation.
+
+Score: 90%
+Status: Correct
+Feedback: Great description of the focal point and its significance! You explained how parallel rays converge and its importance for image formation. Minor addition: could mention the relationship between focal length and lens power.
+
+-----------------------------------
+Question 5: subjective (9/10 points)
+
+Q: What is magnification, and why is it important in optics?
+
+Correct Answer: Magnification is the measure of how much larger an image is compared to the object. It is important in optics as it determines the size of images produced by lenses and mirrors, influencing their application in various optical devices.
+
+Score: 90%
+Status: Correct
+Feedback: Very well explained! You defined magnification correctly and explained its importance in optics with applications. Just missing the mathematical formula (m = v/u or m = hi/ho) to make it complete.
+
+

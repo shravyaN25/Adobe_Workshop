@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 3: Function Tools</title>
+    <link rel="stylesheet" href="../css/workshop.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Workshop 3: Function Tools - Student Data Retrieval</h1>
+        <p>Give AI access to real-time data using function tools to retrieve comprehensive student information.</p>
+        
+        <details class="info">
+            <summary>Learning Objectives (Click to expand)</summary>
+            <ul>
+                <li>Configure function tools for LLMs</li>
+                <li>Give AI access to external data sources</li>
+                <li>Retrieve and aggregate student information</li>
+                <li>Integrate AI with existing systems</li>
+            </ul>
+        </details>
+
+        <div class="card">
+            <h3>Retrieve Student Information</h3>
+            
+            <div class="form-group">
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" value="STU001" placeholder="e.g., STU001">
+                <small>Available IDs: STU001, STU002, STU003</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="exam-request">Information Request</label>
+                <textarea id="exam-request" placeholder="Describe what student information you want...">Loading...</textarea>
+            </div>
+            
+            <button id="tools-btn" class="btn" onclick="WorkshopApp.runToolsDemo(true)">Get Student Details</button>
+            <button class="btn btn-secondary" onclick="WorkshopApp.runToolsDemo(false)">Use Solution</button>
+            
+            <div class="note mt-20">
+                <strong>Instructions:</strong>
+                <ol>
+                    <li>Enter a student ID (STU001, STU002, or STU003)</li>
+                    <li>Describe what student information you want to retrieve</li>
+                    <li>Click "Get Student Details"</li>
+                    <li>Watch AI call function tools to fetch student profile and test history</li>
+                    <li>Complete TODOs in <code>api/workshop/workshop-3-tools-starter.cfm</code> if needed</li>
+                </ol>
+            </div>
+        </div>
+
+        <div id="tools-result" class="result-container"></div>
+
+        <details class="card mt-30">
+            <summary>Available Function Tools (Click to expand)</summary>
+            <div>
+                <div class="card">
+                    <h4>getStudentProfile(studentId)</h4>
+                    <p>Retrieves student demographic and performance data:</p>
+                    <ul>
+                        <li>Name, grade, section</li>
+                        <li>Learning level (beginner, intermediate, advanced)</li>
+                        <li>Overall grade and attendance</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h4>getTestHistory(studentId)</h4>
+                    <p>Retrieves past test performance:</p>
+                    <ul>
+                        <li>Recent test scores by topic</li>
+                        <li>Weak areas needing improvement</li>
+                        <li>Strong areas for reinforcement</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>How It Works (Click to expand)</summary>
+            <div>
+                <ol>
+                    <li><strong>You send a request:</strong> "Get complete information about STU001"</li>
+                    <li><strong>AI analyzes:</strong> "I need to retrieve student profile and test history"</li>
+                    <li><strong>AI calls tools:</strong> getStudentProfile("STU001"), getTestHistory("STU001")</li>
+                    <li><strong>Tools return data:</strong> Level: Intermediate, Weak in: Optics, Strong in: Mechanics</li>
+                    <li><strong>AI aggregates results:</strong> Combines all data into a comprehensive summary</li>
+                </ol>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Real-World Use Cases (Click to expand)</summary>
+            <div>
+                <ul>
+                    <li><strong>Student Dashboards:</strong> Give AI tools to retrieve and display student data</li>
+                    <li><strong>Database Integration:</strong> Fetch student records from existing systems</li>
+                    <li><strong>Parent/Teacher Reports:</strong> Aggregate comprehensive student information</li>
+                    <li><strong>Academic Counseling:</strong> Access student history for personalized guidance</li>
+                    <li><strong>Performance Analysis:</strong> Retrieve and analyze student performance data</li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="card">
+            <summary>Key Concepts Demonstrated (Click to expand)</summary>
+            <div>
+                <ul>
+                    <li><strong>Function Tool Configuration:</strong> Define tools with schemas</li>
+                    <li><strong>Dynamic Tool Calling:</strong> AI decides when to use tools</li>
+                    <li><strong>Data Integration:</strong> Connect AI to existing systems</li>
+                    <li><strong>Data Aggregation:</strong> Combine multiple data sources intelligently</li>
+                </ul>
+                
+                <h4>Educational Value</h4>
+                <ul>
+                    <li>Information Access: Retrieve comprehensive student data on demand</li>
+                    <li>Efficiency: Automate data lookup and aggregation</li>
+                    <li>Scalability: Same approach works for 10 or 1000 students</li>
+                    <li>Integration: Connect to SIS, LMS, grade books, etc.</li>
+                </ul>
+            </div>
+        </details>
+
+        <div class="mt-30">
+            <a href="exam-grader.html" class="btn btn-secondary">Previous: Workshop 2</a>
+            <a href="rag-demo.html" class="btn btn-secondary">Optional: RAG Demo</a>
+            <a href="../index.html" class="btn">Back to Home</a>
+        </div>
+    </div>
+    
+    <!-- Load scripts at the end for better performance and reliability -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load configuration from API on page load
+        fetch('../api/config.cfm')
+            .then(response => response.json())
+            .then(config => {
+                // Populate textarea with example request
+                const exampleRequest = `Get complete information about this student including their profile, learning level, performance history, and areas of strength and weakness.`;
+                document.getElementById('exam-request').value = exampleRequest;
+            })
+            .catch(error => {
+                console.error('Failed to load config:', error);
+                // Fallback to hardcoded value
+                document.getElementById('exam-request').value = 'Get complete information about this student including their profile, learning level, performance history, and areas of strength and weakness.';
+            });
+    </script>
+</body>
+</html>
+

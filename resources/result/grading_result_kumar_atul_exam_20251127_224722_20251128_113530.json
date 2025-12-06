@@ -1,0 +1,68 @@
+{
+	"examFilename": "exam_20251127_224722.json",
+	"studentName": "kumar_atul",
+	"finalScore": "47/50 (94%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Correct! You accurately identified the correct statement about the law of reflection.",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Perfect answer! You correctly identified that refractive index is the ratio of the speed of light in vacuum to that in a medium.",
+				"score": 100,
+				"questionNumber": 2,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Excellent explanation of the difference between reflection and refraction! Clear and concise. Could add one more detail about how angles are measured relative to the normal in both cases.",
+				"score": 90,
+				"questionNumber": 3,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Great description of the focal point and its significance! You explained how parallel rays converge and its importance for image formation. Minor addition: could mention the relationship between focal length and lens power.",
+				"score": 90,
+				"questionNumber": 4,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Very well explained! You defined magnification correctly and explained its importance in optics with applications. Just missing the mathematical formula (m = v/u or m = hi/ho) to make it complete.",
+				"score": 90,
+				"questionNumber": 5,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-28 11:35:30",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251128_113530"
+	}
+}
+

@@ -1,0 +1,70 @@
+EXAM RESULT - Kumar Atul
+======================================
+
+Exam: Exam on Light - Reflection and Refraction
+Subject: Class 10 Physics
+Chapter: Light - Reflection and Refraction
+Difficulty: hard
+Date Taken: 2025-11-28 09:30:15
+Final Score: 35/50 (70%)
+
+DETAILED PERFORMANCE:
+
+-----------------------------------
+Question 1: mcq (10/10 points)
+
+Q: Which of the following statements is true regarding the laws of reflection?
+
+Options: a) The angle of incidence is always greater than the angle of reflection., b) The incident ray, reflected ray, and the normal lie in different planes., c) The angle of incidence is equal to the angle of reflection., d) Reflection occurs only on concave surfaces.
+
+Correct Answer: c) The angle of incidence is equal to the angle of reflection.
+
+Score: 100%
+Status: Correct
+Feedback: Correct! You properly identified the correct statement about the law of reflection.
+
+-----------------------------------
+Question 2: subjective (6/10 points)
+
+Q: What does the term 'refractive index' indicate, and how does it affect the passage of light through different media?
+
+Correct Answer: The refractive index indicates how much the speed of light decreases in a given medium compared to its speed in a vacuum. A higher refractive index means that light travels slower in that medium, leading to more bending (refraction) as it enters the medium at an angle.
+
+Score: 60%
+Status: Incorrect/Partial
+Feedback: Good basic understanding of refractive index and light speed. However, your explanation could be more detailed about the relationship between refractive index and the degree of bending. Also mention Snell's law.
+
+-----------------------------------
+Question 3: subjective (5/10 points)
+
+Q: Explain the significance of the mirror formula and how it applies to both concave and convex mirrors.
+
+Correct Answer: The mirror formula (1/f = 1/v + 1/u) relates the focal length (f), image distance (v), and object distance (u) for mirrors. For concave mirrors, the focal length is considered positive, allowing us to form real and virtual images, while for convex mirrors, the focal length is negative, leading only to virtual images. This formula helps to predict how light behaves when reflecting off different mirror types.
+
+Score: 50%
+Status: Incorrect/Partial
+Feedback: You've covered the mirror formula but your explanation lacks depth. You should elaborate more on how the sign conventions work for concave vs convex mirrors and provide examples of image formation scenarios.
+
+-----------------------------------
+Question 4: subjective (8/10 points)
+
+Q: Describe the phenomenon of refraction and provide a real-world example that illustrates this concept.
+
+Correct Answer: Refraction is the bending of light as it passes from one medium to another, due to a change in its speed. A common example is the bending of a straw when placed in a glass of water, where the straw appears broken at the water's surface due to light bending as it exits the water and enters the air.
+
+Score: 80%
+Status: Correct
+Feedback: Well explained with a good real-world example! Your description of the straw in water is excellent. Minor improvement: mention the actual speed change and why it happens.
+
+-----------------------------------
+Question 5: subjective (6/10 points)
+
+Q: Compare and contrast the power of convex and concave lenses in relation to their focal lengths.
+
+Correct Answer: The power of a lens (P) is defined as the reciprocal of its focal length (f) in meters. Convex lenses have positive focal lengths, thus producing positive power (P = 1/f; f > 0), and they can converge light rays, forming real images. In contrast, concave lenses have negative focal lengths (P = 1/f; f < 0) and diverge light rays, forming virtual images. This difference in focal lengths and resulting powers is crucial for applications like eyeglasses and projectors.
+
+Score: 60%
+Status: Incorrect/Partial
+Feedback: You understand the basic concept of lens power and focal length relationship. However, your answer needs more mathematical rigor. Include the formula P = 1/f and explain units (diopters). Also, elaborate more on practical applications.
+
+

@@ -1,0 +1,68 @@
+{
+	"examFilename": "exam_20251127_214737.json",
+	"studentName": "kumar_atul",
+	"finalScore": "42/50 (84%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Perfect! Correct answer identifying that the angle of incidence equals the angle of reflection.",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Excellent! You correctly identified that a concave lens is used for myopia correction because it diverges light rays.",
+				"score": 100,
+				"questionNumber": 2,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 8.0,
+			"grade": {
+				"feedback": "Very good explanation of refraction! You clearly described the bending towards the normal and explained the reason. Could be improved by mentioning the actual change in wavelength and providing the mathematical relationship (Snell's law).",
+				"score": 80,
+				"questionNumber": 3,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 9.0,
+			"grade": {
+				"feedback": "Excellent answer! You thoroughly explained the sign conventions for focal length in both mirror types and their implications for image formation. Just a minor point: could mention specific numerical examples.",
+				"score": 90,
+				"questionNumber": 4,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 5.0,
+			"grade": {
+				"feedback": "Good start on explaining lens power. You correctly mentioned the formula P = 1/f and the significance of positive vs negative power. However, your explanation of practical applications is too brief. Expand on how different powers are used in microscopes, telescopes, and corrective eyewear with specific examples.",
+				"score": 50,
+				"questionNumber": 5,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-28 10:12:45",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251128_101245"
+	}
+}
+

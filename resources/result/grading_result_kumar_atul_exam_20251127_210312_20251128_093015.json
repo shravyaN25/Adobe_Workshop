@@ -1,0 +1,68 @@
+{
+	"examFilename": "exam_20251127_210312.json",
+	"studentName": "kumar_atul",
+	"finalScore": "35/50 (70%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10.0,
+			"grade": {
+				"feedback": "Correct! You properly identified the correct statement about the law of reflection.",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 6.0,
+			"grade": {
+				"feedback": "Good basic understanding of refractive index and light speed. However, your explanation could be more detailed about the relationship between refractive index and the degree of bending. Also mention Snell's law.",
+				"score": 60,
+				"questionNumber": 2,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 5.0,
+			"grade": {
+				"feedback": "You've covered the mirror formula but your explanation lacks depth. You should elaborate more on how the sign conventions work for concave vs convex mirrors and provide examples of image formation scenarios.",
+				"score": 50,
+				"questionNumber": 3,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 8.0,
+			"grade": {
+				"feedback": "Well explained with a good real-world example! Your description of the straw in water is excellent. Minor improvement: mention the actual speed change and why it happens.",
+				"score": 80,
+				"questionNumber": 4,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 6.0,
+			"grade": {
+				"feedback": "You understand the basic concept of lens power and focal length relationship. However, your answer needs more mathematical rigor. Include the formula P = 1/f and explain units (diopters). Also, elaborate more on practical applications.",
+				"score": 60,
+				"questionNumber": 5,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-28 09:30:15",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251128_093015"
+	}
+}
+

@@ -1,0 +1,67 @@
+{
+	"examFilename": "exam_20251127_224722.json",
+	"studentName": "John Snow",
+	"finalScore": "20/50 (40%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Correct answer! You accurately identified the law of reflection.",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Well done! You correctly described the refractive index.",
+				"score": 100,
+				"questionNumber": 2,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 0,
+			"grade": {
+				"feedback": "No answer provided. Please ensure to attempt all questions.",
+				"score": 0,
+				"questionNumber": 3,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 0,
+			"grade": {
+				"feedback": "No answer provided. Ensure to explain the significance of the focal point.",
+				"score": 0,
+				"questionNumber": 4,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 0,
+			"grade": {
+				"feedback": "Partially provided answer. You need to clearly explain what magnification is and its importance.",
+				"score": 0,
+				"questionNumber": 5,
+				"isCorrect": false
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-27 22:54:34",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251127_225434"
+	}
+}

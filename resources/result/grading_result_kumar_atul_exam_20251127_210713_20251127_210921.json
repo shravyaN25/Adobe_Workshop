@@ -1,0 +1,67 @@
+{
+	"examFilename": "exam_20251127_210713.json",
+	"studentName": "kumar atul",
+	"finalScore": "50/50 (100%)",
+	"gradingResults": [
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Correctly identified that the normal line is perpendicular to the surface at the point of incidence.",
+				"score": 100,
+				"questionNumber": 1,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 1
+		},
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Correctly stated that magnification provides a relationship between object height and image height.",
+				"score": 100,
+				"questionNumber": 2,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 2
+		},
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Well articulated answer explaining how the refractive index affects the bending of light, including how it relates to perception of objects.",
+				"score": 100,
+				"questionNumber": 3,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 3
+		},
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Completely captured the essence of the mirror formula and its importance in practical applications using clear examples.",
+				"score": 100,
+				"questionNumber": 4,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 4
+		},
+		{
+			"pointsEarned": 10,
+			"grade": {
+				"feedback": "Accurate explanation of the differences between convex and concave lenses and their implications for vision correction.",
+				"score": 100,
+				"questionNumber": 5,
+				"isCorrect": true
+			},
+			"points": 10,
+			"questionNumber": 5
+		}
+	],
+	"gradedAt": "2025-11-27 21:09:21",
+	"metadata": {
+		"totalQuestions": 5,
+		"timestamp": "20251127_210921"
+	}
+}
